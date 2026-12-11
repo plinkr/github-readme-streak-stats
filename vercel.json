@@ -6,7 +6,13 @@
         { "src": "/", "dest": "/api/index.php" }
     ],
     "functions": {
-        "api/**/*": {
+        "api/index.php": {
+            "runtime": "vercel-php@0.6.2"
+        },
+        "api/demo/index.php": {
+            "runtime": "vercel-php@0.6.2"
+        },
+        "api/demo/vercel-static.php": {
             "runtime": "vercel-php@0.6.2"
         }
     }
